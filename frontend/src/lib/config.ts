@@ -1,4 +1,4 @@
 export const site = {
-    name: "One-Click",
+    name: "Autostack",
     description: "Deploy your favourite container with a single click in Kubernetes."
 };

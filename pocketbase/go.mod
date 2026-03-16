@@ -1,4 +1,4 @@
-module github.com/janlauber/one-click
+module github.com/PranavMagar/autostack
 
 go 1.23.0
 

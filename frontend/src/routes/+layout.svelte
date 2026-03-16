@@ -38,10 +38,10 @@
   >
     <a
       class="hover:text-gray-500 dark:text-gray-500 dark:hover:text-gray-400 transition-all ease-in-out duration-200"
-      href="https://github.com/janlauber/one-click/releases/tag/{$version}"
+      href="https://github.com/PranavMagar/AutoStack/releases/tag/{$version}"
       target="_blank"
     >
-      One-Click {$version}
+      Autostack {$version}
     </a>
     |
     <a
